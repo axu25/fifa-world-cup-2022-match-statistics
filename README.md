@@ -37,7 +37,3 @@ An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. P
 - **shinyWidgets**  
 - **dplyr**, **stringr**, **readr**  
 - **ggplot2** 
-
-## Conclusion
-
-Made by AliAnn Xu as the final project for STAT 6365E: Modern Statistical Programming at the University of Georgia.
