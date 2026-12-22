@@ -1,15 +1,12 @@
 Final project for STAT 6365E: Modern Statistical Programming at the University of Georgia. 
-# FIFA World Cup 2022 Match Statistics
+
+# Overview
 
 An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. Pick a team and one of the opponents they faced, and the app shows how the two teams did against each other.
 
 **[Try the live app](https://aliannxu.shinyapps.io/fifa-world-cup/)**
 
-![Goals tab showing Argentina with 2 goals and Australia with 1](goals-tab.jpg)
 
-## Why I made this
-
-A final score only tells part of the story. I wanted an easy way to look at two teams side by side and see who had the ball more, who set up goals, and who stopped them.
 
 ## What the app shows
 
@@ -29,21 +26,6 @@ A final score only tells part of the story. I wanted an easy way to look at two 
 3. Choose an opponent. The list only includes teams they played, in the group stage or the knockout rounds.
 4. Click through the tabs to see each statistic.
 
-## Run it on your computer
-
-Install the packages in R:
-
-```r
-install.packages(c("shiny", "shinyWidgets", "readr", "stringr", "dplyr", "ggplot2"))
-```
-
-Then run the app straight from GitHub:
-
-```r
-shiny::runGitHub("fifa-world-cup-2022-match-statistics", "axu25", ref = "main")
-```
-
-Or download the repository, open `app.R` in RStudio, and click **Run App**. Keep `app.R` and the CSV file in the same folder.
 
 ## Data
 
@@ -79,6 +61,6 @@ Before plotting, the app:
 | `fifa_world_cup_matches.csv` | Match data |
 | `goals-tab.jpg`, `possession-tab.jpg` | Screenshots used in this README |
 
-## About
+## Conclusion
 
 Made by AliAnn Xu as the final project for STAT 6365E: Modern Statistical Programming at the University of Georgia.
