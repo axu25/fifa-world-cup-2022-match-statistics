@@ -1,5 +1,5 @@
 
-# Overview
+# FIFA World Cup Qatar 2022
 
 An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. Pick a team and one of the opponents they faced, and the app shows how the two teams did against each other.
 
@@ -16,8 +16,6 @@ An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. P
 | Assists | Bar chart | Assists by each team |
 | Goal Preventions | Bar chart | Goal preventions by each team |
 
-![Possession tab showing Argentina at 53% and Australia at 35%](possession-tab.jpg)
-
 ## How to use it
 
 1. Move the slider to choose a group (A to H).
@@ -26,20 +24,8 @@ An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. P
 4. Click through the tabs to see each statistic.
 
 
-## Data
 
-`fifa_world_cup_matches.csv` has one row for each of the 64 matches and 88 columns, covering all 32 teams. The app uses only some of the columns. The rest include passes, shots, fouls, and corners.
-
-<!-- Add the data source here, for example: Source: [dataset name](link) -->
-
-Before plotting, the app:
-
-- changes team names from all capitals to title case
-- renames "Korea Republic" to "South Korea"
-- pulls the group letter from the match category
-- turns possession values such as "42%" into numbers
-
-## Good to know
+## Important Notes
 
 - **Possession does not add up to 100%.** The data has a separate "in contest" share for when neither team controlled the ball. The pie chart leaves it out.
 - **Goals do not include penalty shootouts.** For example, the final shows as 3–3.
