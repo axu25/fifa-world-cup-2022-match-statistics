@@ -3,7 +3,7 @@
 
 An R Shiny app for comparing two teams from the 2022 Men's World Cup in Qatar. Pick a team and one of the opponents they faced, and the app shows how the two teams did against each other.
 
-**[Try the live app](https://aliannxu.shinyapps.io/fifa-world-cup/)**
+**[Live Shiny App](https://aliannxu.shinyapps.io/fifa-world-cup/)**
 
 
 
