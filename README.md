@@ -47,18 +47,10 @@ Before plotting, the app:
 
 ## Built with
 
-- **R** and **Shiny** for the app
-- **shinyWidgets** for the group slider
-- **dplyr**, **stringr**, and **readr** for loading and cleaning the data
-- **ggplot2** for the charts
-
-## Files
-
-| File | Description |
-|---|---|
-| `app.R` | Data cleaning, user interface, and server code |
-| `fifa_world_cup_matches.csv` | Match data |
-| `goals-tab.jpg`, `possession-tab.jpg` | Screenshots used in this README |
+- **R** and **Shiny**  
+- **shinyWidgets**  
+- **dplyr**, **stringr**, **readr**  
+- **ggplot2** 
 
 ## Conclusion
 
